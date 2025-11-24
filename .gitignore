@@ -1,0 +1,19 @@
+# Ignorer les fichiers de configuration PyCharm (personnels)
+.idea/
+
+# Ignorer les fichiers compilés Python
+__pycache__/
+*.pyc
+
+# Ignorer les données (souvent trop lourdes ou confidentielles pour GitHub)
+# Pour ton projet fictif, tu peux commenter ces lignes si tu veux partager le CSV.
+data/
+
+# Ignorer l'environnement virtuel
+venv/
+.venv/
+env/
+
+# Ignorer les modèles lourds
+*.pkl
+*.h5
